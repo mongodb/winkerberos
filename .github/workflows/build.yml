@@ -63,7 +63,7 @@ jobs:
         with:
           msystem: ${{ matrix.msystem }}
           update: true
-          pacboy: cc:p python:p python-setuptools:p python-sphinx:p
+          pacboy: cc:p python:p python-setuptools:p
       - name: Build
         run: CC=cc python setup.py build
       - name: Check
